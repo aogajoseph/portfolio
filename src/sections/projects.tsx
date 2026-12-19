@@ -17,8 +17,7 @@ export const projects: Project[] = [
         category: "Web Apps",
         description:
             "A finance coordination platform that helps groups organise events and achieve shared financial goals.",
-        mark: "A",
-        markClass: "bg-[#005655] text-white",
+        image: "/assets/akiba.png",
         href: "https://akiba-kappa.vercel.app/",
         status: "live",
     },
@@ -27,8 +26,7 @@ export const projects: Project[] = [
         category: "Web Apps",
         description:
             "A payment accountability and shift reconciliation platform built for petrol station teams using M-PESA Tills.",
-        mark: "ST",
-        markClass: "bg-[#005655] text-[#C9F003]",
+        image: "/assets/smart-till.png",
         href: "https://smart-till-omega.vercel.app/",
         status: "live",
     },
