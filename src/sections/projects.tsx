@@ -16,7 +16,7 @@ export const projects: Project[] = [
         title: "Akiba",
         category: "Web Apps",
         description:
-            "A finance coordination platform that helps groups organise events and achieve shared financial goals with convenience and transparency.",
+            "A finance coordination platform that helps groups organise events and achieve shared financial goals.",
         mark: "A",
         markClass: "bg-[#005655] text-white",
         href: "https://akiba-kappa.vercel.app/",
@@ -99,15 +99,12 @@ export function ProjectCard({ project }: { project: Project }) {
                 <p className="inline-flex w-fit items-center rounded-full border border-indigo-200 bg-indigo-50 px-2 py-1 text-[9px] font-medium tracking-wide text-gray-800">
                     {project.category}
                 </p>
-
                 <h3 className="mt-3 text-sm font-medium uppercase text-indigo-600">
                     {project.title}
                 </h3>
-
                 <p className="mt-2 text-sm/6 text-gray-600">
                     {project.description}
                 </p>
-
                 {project.status === "live" && project.href && (
                     <a
                         href={project.href}
@@ -118,7 +115,6 @@ export function ProjectCard({ project }: { project: Project }) {
                         Visit project
                     </a>
                 )}
-
                 {project.status === "coming-soon" && (
                     <span className="mt-4 inline-flex items-center rounded-lg border border-gray-300 px-4 py-2 text-sm text-gray-500">
                         Coming soon
@@ -138,13 +134,10 @@ function ProjectCategory({
 }) {
     return (
         <div className="w-full">
-            <div className="mb-5 flex items-center justify-between border-b border-gray-200 pb-3">
+            <div className="mb-5 border-b border-gray-200 pb-3">
                 <h3 className="text-sm font-semibold uppercase tracking-wide text-gray-800">
                     {title}
                 </h3>
-                <span className="text-xs text-gray-400">
-                    {String(items.length).padStart(2, "0")}
-                </span>
             </div>
             <div className="grid w-full grid-cols-1 items-stretch gap-5 sm:grid-cols-2">
                 {items.map((project) => (
