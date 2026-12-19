@@ -9,6 +9,7 @@ import PricingSection from "./sections/pricing";
 import ServicesSection from "./sections/services";
 import HeroSection from "./sections/hero";
 import ProjectsSection from "./sections/projects";
+import ProjectsPage from "./sections/projects-page";
 import SkillsSection from "./sections/skills";
 
 /* --------------------------------------------
@@ -37,6 +38,7 @@ export default function App() {
   return (
     <Routes>
       <Route path="/" element={<Home />} />
+      <Route path="/projects" element={<ProjectsPage />} />
     </Routes>
   );
 }
