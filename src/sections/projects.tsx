@@ -91,18 +91,18 @@ export function ProjectCard({ project }: { project: Project }) {
                 />
             ) : (
                 <div className={`flex aspect-video w-full items-center justify-center ${project.markClass ?? "bg-gray-100 text-gray-800"}`}>
-                    <span className="text-5xl font-semibold tracking-tight">{project.mark}</span>
+                    <span className="text-4xl font-semibold tracking-tight">{project.mark}</span>
                 </div>
             )}
 
-            <div className="p-5">
+            <div className="p-4">
                 <p className="inline-flex w-fit items-center rounded-full border border-indigo-200 bg-indigo-50 px-2 py-1 text-[9px] font-medium tracking-wide text-gray-800">
-                    {project.category}
+                    Personal project
                 </p>
-                <h3 className="mt-3 text-sm font-medium uppercase text-indigo-600">
+                <h3 className="mt-2 text-sm font-medium uppercase text-indigo-600">
                     {project.title}
                 </h3>
-                <p className="mt-2 text-sm/6 text-gray-600">
+                <p className="mt-2 text-xs/5 text-gray-600">
                     {project.description}
                 </p>
                 {project.status === "live" && project.href && (
@@ -110,13 +110,13 @@ export function ProjectCard({ project }: { project: Project }) {
                         href={project.href}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="mt-4 inline-flex items-center rounded-lg border border-indigo-600 px-4 py-2 text-sm text-indigo-600 transition hover:bg-indigo-50"
+                        className="mt-3 inline-flex items-center rounded-lg border border-indigo-600 px-3 py-1.5 text-xs text-indigo-600 transition hover:bg-indigo-50"
                     >
                         Visit project
                     </a>
                 )}
                 {project.status === "coming-soon" && (
-                    <span className="mt-4 inline-flex items-center rounded-lg border border-gray-300 px-4 py-2 text-sm text-gray-500">
+                    <span className="mt-3 inline-flex items-center rounded-lg border border-gray-300 px-3 py-1.5 text-xs text-gray-500">
                         Coming soon
                     </span>
                 )}
@@ -134,10 +134,11 @@ function ProjectCategory({
 }) {
     return (
         <div className="w-full">
-            <div className="mb-5 border-b border-gray-200 pb-3">
+            <div className="mb-5">
                 <h3 className="text-sm font-semibold uppercase tracking-wide text-gray-800">
                     {title}
                 </h3>
+                <div aria-hidden="true" className="mt-3 h-1 w-10 rounded-full bg-indigo-600" />
             </div>
             <div className="grid w-full grid-cols-1 items-stretch gap-5 sm:grid-cols-2">
                 {items.map((project) => (
