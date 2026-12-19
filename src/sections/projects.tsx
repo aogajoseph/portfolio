@@ -134,11 +134,10 @@ function ProjectCategory({
 }) {
     return (
         <div className="w-full">
-            <div className="mb-5">
+            <div className="mb-5 border-b border-gray-200 pb-3">
                 <h3 className="text-sm font-semibold uppercase tracking-wide text-gray-800">
                     {title}
                 </h3>
-                <div aria-hidden="true" className="mt-3 h-1 w-10 rounded-full bg-indigo-600" />
             </div>
             <div className="grid w-full grid-cols-1 items-stretch gap-5 sm:grid-cols-2">
                 {items.map((project) => (
