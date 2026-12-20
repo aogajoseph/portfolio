@@ -18,7 +18,7 @@ export const projects: Project[] = [
         description:
             "A finance coordination platform that helps groups organise events and achieve shared financial goals.",
         image: "/assets/akiba.png",
-        href: "https://akiba-kappa.vercel.app/",
+        href: "https://akibaapp.vercel.app/",
         status: "live",
     },
     {
@@ -27,7 +27,7 @@ export const projects: Project[] = [
         description:
             "A payment accountability and shift reconciliation platform built for petrol station teams using M-PESA Tills.",
         image: "/assets/smart-till.png",
-        href: "https://smart-till-omega.vercel.app/",
+        href: "https://smarttill.vercel.app/",
         status: "live",
     },
     {
@@ -45,7 +45,7 @@ export const projects: Project[] = [
         description:
             "An innovation company being developed to research, develop and commercialize ideas into products, services and intellectual properties.",
         image: "/assets/globe.png",
-        href: "https://globe-rosy-two.vercel.app/",
+        href: "https://globehq.vercel.app/",
         status: "live",
     },
     {
@@ -54,7 +54,7 @@ export const projects: Project[] = [
         description:
             "A premium digital presence for celebrities and public figures, showcasing their personal brand, achievements, projects and exclusive content.",
         image: "/assets/darmian-kingston.png",
-        href: "https://darmian-kingston.vercel.app/",
+        href: "https://darmiankingston.vercel.app/",
         status: "live",
     },
     {
@@ -63,7 +63,7 @@ export const projects: Project[] = [
         description:
             "A refined restaurant website designed to showcase culinary excellence, seasonal offerings, reservations and memorable dining experiences.",
         image: "/assets/alora-kitchen.png",
-        href: "https://alora-kitchen.vercel.app/",
+        href: "https://alorakitchen.vercel.app/",
         status: "live",
     },
     {
@@ -72,7 +72,7 @@ export const projects: Project[] = [
         description:
             "A modern real estate website designed to simplify the discovery of premium properties and unlock exceptional investment opportunities.",
         image: "/assets/summit-properties.png",
-        href: "https://summit-properties-eight.vercel.app/",
+        href: "https://summitproperties.vercel.app/",
         status: "live",
     },
 ];
